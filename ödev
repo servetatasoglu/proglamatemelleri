@@ -1,0 +1,62 @@
+1. Ad ve Soyad
+ad = input("Adınızı girin: ")
+soyad = input("Soyadınızı girin: ")
+print("Tam adınız:", ad, soyad)
+
+ 2. Toplam, Fark, Çarpım
+sayi1 = int(input("Birinci sayıyı girin: "))
+sayi2 = int(input("İkinci sayıyı girin: "))
+print("Toplam:", sayi1 + sayi2)
+print("Fark:", sayi1 - sayi2)
+print("Çarpım:", sayi1 * sayi2)
+
+3. Yaş kontrolü
+yas = int(input("Yaşınızı girin: "))
+print("18 yaşından büyük mü?", yas > 18)
+
+4. Dikdörtgen Alan ve Çevre
+kisa = int(input("Kısa kenarı girin: "))
+uzun = int(input("Uzun kenarı girin: "))
+print("Alan:", kisa * uzun)
+print("Çevre:", 2 * (kisa + uzun))
+
+5. Pozitif mi
+sayi = int(input("Bir sayı girin: "))
+print("Pozitif mi?", sayi > 0)
+
+6. Kelimenin ilk 3 ve son 2 harfi
+kelime = input("Bir kelime girin: ")
+print("İlk 3 harf:", kelime[0:3])
+print("Son 2 harf:", kelime[-2:])
+
+ 7. Ortalama
+sayi1 = int(input("Birinci sayıyı girin: "))
+sayi2 = int(input("İkinci sayıyı girin: "))
+ortalama = (sayi1 + sayi2) / 2
+print("Ortalama:", float(ortalama))
+
+8. Çift sayı kontrolü
+sayi1 = int(input("Birinci sayıyı girin: "))
+sayi2 = int(input("İkinci sayıyı girin: "))
+print("Her ikisi de çift mi?", sayi1 % 2 == 0 and sayi2 % 2 == 0)
+
+9. Metin uzunluğu ve büyük harf hali
+metin = input("Bir metin girin: ")
+print("Uzunluk:", len(metin))
+print("Büyük harf hali:", metin.upper())
+
+10. Daire alanı
+pi = 3.14
+yaricap = float(input("Yarıçapı girin: "))
+alan = pi * (yaricap ** 2)
+print("Dairenin alanı:", alan)
+
+11. Sayı karşılaştırma
+sayi1 = int(input("Birinci sayıyı girin: "))
+sayi2 = int(input("İkinci sayıyı girin: "))
+print("Eşit mi?", sayi1 == sayi2)
+print("Birinci ikinci sayıdan büyük mü?", sayi1 > sayi2)
+
+12. 3 ve 5'e bölünebilirlik
+sayi = int(input("Bir sayı girin: "))
+print("Hem 3’e hem 5’e tam bölünüyor mu", sayi % 3 == 0 and sayi % 5 == 0)
